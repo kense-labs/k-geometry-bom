@@ -1,0 +1,8 @@
+{
+  "scope": "工程物料表 (BOM) 展平与 SKU 合并汇总，按父装配件倍率计算叶子零件总需求量，拒绝非正数量或非法零件号。",
+  "domain": "重复 SKU 合并、装配倍率乘法与非法数量/SKU 共 16 组 BOM 汇总验证。",
+  "mutant": [
+    "        let qty = qtys[i] * mults[i];",
+    "        let qty = qtys[i] + mults[i];"
+  ]
+}
