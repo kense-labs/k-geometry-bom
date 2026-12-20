@@ -1,6 +1,6 @@
 # k-geometry-bom
 
-K1839 · 物料表汇总 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1839 · 物料表汇总 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 工程物料表 (BOM) 展平与 SKU 合并汇总，按父装配件倍率计算叶子零件总需求量，拒绝非正数量或非法零件号。
 
@@ -11,7 +11,7 @@ K1839 · 物料表汇总 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import geometry_bom;`：
 
 ```sh
-k add kense-labs/k-geometry-bom --version "^0.1.0"
+k add kense-labs/k-geometry-bom --version "^0.1.1"
 k lock
 k audit
 ```
