@@ -12,5 +12,10 @@ fn main() {
     let bad = geometry_bom::count_parts(skus[..], bad_q[..], mults[..], 3);
     assert(!bad.ok && bad.rc == 2);
     assert(geometry_bom::bom_diagnostic(bad.rc) == "invalid_sku_or_quantity");
+
+    let b1 = geometry_bom::count_parts(skus[..], qtys[..], mults[..], 0);
+    assert(!b1.ok && b1.rc == 1);
+    assert(geometry_bom::bom_diagnostic(0) == "ok");
+    assert(geometry_bom::bom_diagnostic(1) == "empty_or_oversized_bom");
     print("E2E OK");
 }
