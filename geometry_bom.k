@@ -1,7 +1,7 @@
 namespace geometry_bom;
 
 import std;
-import .internal.core;
+import .internal.geometry_bom_core;
 
 struct BomReport {
     ok:          bool = false,
@@ -29,7 +29,7 @@ fn count_parts(skus: const i64[:], qtys: const i64[:], mults: const i64[:], n: i
         }
         let qty = qtys[i] * mults[i];
         total += qty;
-        if core::find_sku(uniq[..], ulen, skus[i]) < 0 {
+        if geometry_bom_core::find_sku(uniq[..], ulen, skus[i]) < 0 {
             uniq[ulen] = skus[i];
             ulen += 1;
         }

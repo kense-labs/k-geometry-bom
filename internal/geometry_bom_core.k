@@ -1,4 +1,4 @@
-namespace core;
+namespace geometry_bom_core;
 
 import std;
 
