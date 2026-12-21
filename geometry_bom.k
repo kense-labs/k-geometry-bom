@@ -10,13 +10,13 @@ struct BomReport {
     total_units: i64  = 0,
 }
 
-fn bom_diagnostic(rc: i64) -> const u8[:] {
+inline fn bom_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "empty_or_oversized_bom"; }
     return "invalid_sku_or_quantity";
 }
 
-fn count_parts(skus: const i64[:], qtys: const i64[:], mults: const i64[:], n: i64) -> BomReport {
+inline fn count_parts(skus: const i64[:], qtys: const i64[:], mults: const i64[:], n: i64) -> BomReport {
     if n <= 0 || n > 16 || n > skus.len || n > qtys.len || n > mults.len {
         return BomReport { ok: false, rc: 1, .. };
     }
